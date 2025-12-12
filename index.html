@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corinthians</title>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Lato:wght@100..900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap'); /* Header */
+    @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500&display=swap'); /* Rodapé */
+
+    body {
+        margin: 0;
+        background-image: url("img/torcida.jpeg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        font-family: Arial, sans-serif;
+        color: white;
+    }
+
+    header {
+        width: 100%;
+        padding: 20px 0;
+        background: rgba(0, 0, 0, 0.85);
+        color: white;
+        text-align: center;
+        letter-spacing: 3px;
+        font-weight: bold;
+        border-bottom: 3px solid #da2121;
+        text-transform: uppercase;
+        position: relative;
+    }
+
+    header h4 {
+        font-family: 'Bebas Neue', sans-serif;
+        font-size: 45px;
+        margin: 0;
+        text-shadow: 0 0 10px black;
+    }
+
+    .logo {
+        position: absolute;
+        top: 50%;
+        left: 30px;
+        transform: translateY(-50%);
+        width: 120px;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        padding: 40px;
+    }
+
+    #nav {
+        width: 280px;
+        height: 400px;
+        background: rgba(0, 0, 0, 0.8);
+        border-left: 5px solid #db1627;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-radius: 15px;
+        padding: 20px;
+    }
+
+    #nav a {
+        color: white;
+        text-decoration: none;
+        font-family:'Times New Roman', Times, serif;
+        font-size: 24pt;
+        margin: 10px 0;
+    }
+
+    #principal {
+        width: 1000px;
+        height: 600px;
+        background: rgba(0, 0, 0, 0.55);
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 0 20px rgba(0,0,0,0.7);
+    }
+
+    #principal iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+    }
+
+    /* RODAPÉ */
+    #rodape {
+        background: rgba(0, 0, 0, 0.85);
+        text-align: center;
+        padding: 15px 0;
+        font-size: 22px;
+        border-top: 3px solid rgb(204, 8, 8);
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        font-family: 'Oswald', sans-serif;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        text-shadow: 0 0 6px black;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="img/escudo.png" alt="Corinthians" class="logo">
+    <h4>Sport Club Corinthians Paulista</h4>
+</header>
+
+<div class="container">
+
+    <div id="nav">
+        <a href="historia.html" target="article">História</a>
+        <a href="identidade.html" target="article">Identidade</a>
+        <a href="titulos.html" target="article">Títulos</a>
+        <a href="torcida.html" target="article">Torcida</a>
+        <a href="elenco.html" target="article">Elenco</a>
+        <a href="formulario.html" target="article">Formulário</a>
+    </div>
+
+    <div id="principal">
+        <iframe name="article" src="inicio.html"></iframe>
+    </div>
+
+</div>
+
+<div id="rodape">Vai Corinthians!</div>
+
+</body>
+</html>

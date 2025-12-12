@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário Fiel Torcida</title>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+
+    body {
+        overflow-x: hidden;
+        margin: 0;
+        background-image: url("torcida.jpeg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        font-family: Arial, sans-serif;
+        color: white;
+    }
+
+    .box {
+        max-width: 1000px;
+        width: 95%;
+        margin: auto;
+        margin-top: 20px;
+        padding: 25px;
+        border-radius: 15px;
+        background: rgba(255,255,255,0.15);
+        backdrop-filter: blur(4px);
+        box-shadow: 0 0 20px rgba(0,0,0,0.7);
+    }
+
+    h1 {
+        font-family: 'Montserrat', sans-serif;
+        text-shadow: 0 0 20px black;
+        font-size: 28pt;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    form {
+        font-size: 14pt;
+        font-weight: bold;
+        text-shadow: 0 0 10px black;
+    }
+
+    label {
+        display: block;
+        margin-top: 12px;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border-radius: 10px;
+        border: none;
+        font-size: 14pt;
+        background: rgba(0,0,0,0.5);
+        color: white;
+        box-shadow: 0 0 8px black inset;
+    }
+
+    textarea {
+        height: 120px;
+        resize: none;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 20px;
+        padding: 12px;
+        font-size: 16pt;
+        font-weight: bold;
+        border: none;
+        border-radius: 10px;
+        background: #000000;
+        color: white;
+        cursor: pointer;
+        text-transform: uppercase;
+        box-shadow: 0 0 12px black;
+    }
+
+    button:hover {
+        background: #ffffff;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <h1>Associação Fiel Torcida</h1>
+
+    <form>
+        <label>1. Nome Completo:</label>
+        <input type="text" required>
+
+        <label>2. Data de Nascimento:</label>
+        <input type="date" required>
+
+        <label>3. CPF:</label>
+        <input type="text" required>
+
+        <label>4. Telefone:</label>
+        <input type="tel" required>
+
+        <label>5. Estado:</label>
+        <select required>
+            <option value="">Selecione</option>
+            <option>SP</option><option>RJ</option><option>MG</option><option>RS</option>
+            <option>PR</option><option>SC</option><option>ES</option><option>BA</option>
+            <option>GO</option><option>DF</option><option>Outros</option>
+        </select>
+
+        <label>6. Cidade:</label>
+        <input type="text" required>
+
+        <label>7. Quando começou a torcer:</label>
+        <input type="text">
+
+        <label>8. O que fez você se apaixonaar pelo Corinthians:</label>
+        <input type="email" required>
+
+        <label>9. Teve influência de algúem? Se sim, quem:</label>
+        <input type="text" required>
+
+        <label>10. Já é torcedor organizado?</label>
+        <select required>
+            <option value="">Selecione</option>
+            <option>Sim</option>
+            <option>Não</option>
+        </select>
+
+        <label>11. Plano de Sócio:</label>
+        <select required>
+            <option value="">Selecione</option>
+            <option>Fiel Bronze</option>
+            <option>Fiel Prata</option>
+            <option>Fiel Ouro</option>
+            <option>Fiel Diamante</option>
+        </select>
+
+        <label>12. Sugestões para melhoria:</label>
+        <textarea placeholder="Sugestões..."></textarea>
+
+        <button type="submit">Enviar Cadastro</button>
+    </form>
+
+</div>
+
+</body>
+</html>

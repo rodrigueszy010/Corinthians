@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elenco</title>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Lato:wght@100..900&display=swap');
+
+    body {
+        overflow-x: hidden;
+        margin: 0;
+        background-image: url("torcida.jpeg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        font-family: Arial, sans-serif;
+        color: white;
+    }
+
+    .box {
+        max-width: 1260px;
+        width: 96%;
+        margin: auto;
+        margin-top: 20px;
+        padding: 25px;
+        border-radius: 15px;
+        background: rgba(255,255,255,0.15);
+        backdrop-filter: blur(4px);
+        box-shadow: 0 0 20px rgba(0,0,0,0.7);
+    }
+
+    h1 {
+        font-family: 'Montserrat', sans-serif;
+        text-shadow: 0 0 20px black;
+        font-size: 30pt;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    h2 {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 22pt;
+        text-shadow: 0 0 10px black;
+        border-bottom: 2px solid white;
+        padding-bottom: 5px;
+        margin-top: 30px;
+        text-transform: uppercase;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 20px;
+        margin-top: 15px;
+    }
+
+    .card {
+        background: rgba(0,0,0,0.65);
+        border-radius: 15px;
+        padding: 15px;
+        text-align: center;
+        box-shadow: 0 0 10px black;
+    }
+
+    .card img {
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+        border-radius: 12px;
+        border: 2px solid white;
+    }
+
+    .nome {
+        font-size: 16pt;
+        margin-top: 10px;
+        font-weight: bold;
+        text-shadow: 0 0 10px black;
+    }
+
+    .posicao {
+        font-size: 12pt;
+        opacity: 0.9;
+        text-transform: uppercase;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h1>Elenco do Corinthians</h1>
+
+    <!-- GOLEIROS -->
+    <h2>Goleiros</h2>
+    <div class="grid">
+
+        <div class="card">
+            <img src="img/elenco/hugos.png" alt="Hugo Souza">
+            <div class="nome">Hugo Souza</div>
+            <div class="posicao">Goleiro</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/donelli.png" alt="Matheus Donelli">
+            <div class="nome">Matheus Donelli</div>
+            <div class="posicao">Goleiro</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/longo.png" alt="Felipe Longo">
+            <div class="nome">Felipe Longo</div>
+            <div class="posicao">Goleiro</div>
+        </div>
+
+    </div>
+
+    <!-- ZAGUEIROS -->
+    <h2>Zagueiros</h2>
+    <div class="grid">
+
+        <div class="card">
+            <img src="img/elenco/felix.png" alt="Félix Torres">
+            <div class="nome">Félix Torres</div>
+            <div class="posicao">Zagueiro</div>
+        </div>
+
+         <div class="card">
+            <img src="img/elenco/caca.png" alt="Cacá">
+            <div class="nome">Cacá</div>
+            <div class="posicao">Zagueiro</div>
+        </div>
+
+         <div class="card">
+            <img src="img/elenco/joaopedro.png" alt="joao pedro">
+            <div class="nome">João Pedro</div>
+            <div class="posicao">Zagueiro</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/gustavohenrique.png" alt="Gustavo Henrique">
+            <div class="nome">Gustavo Henrique</div>
+            <div class="posicao">Zagueiro</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/andreramalho.png" alt="André Ramalho">
+            <div class="nome">André Ramalho</div>
+            <div class="posicao">Zagueiro</div>
+        </div>
+
+    </div>
+
+    <!-- LATERAIS -->
+    <h2>Laterais</h2>
+    <div class="grid">
+
+        <div class="card">
+            <img src="img/elenco/matheuzinho.png" alt="Matheuzinho">
+            <div class="nome">Matheuzinho</div>
+            <div class="posicao">Lateral</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/angileri.png" alt="Angileri">
+            <div class="nome">Fabrizio Angileri</div>
+            <div class="posicao">Lateral</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/hugo.png" alt="Hugo">
+            <div class="nome">Hugo</div>
+            <div class="posicao">Lateral</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/bidu.png" alt="Matheus Bidu">
+            <div class="nome">Matheus Bidu</div>
+            <div class="posicao">Lateral</div>
+        </div>
+
+    </div>
+
+    <!-- VOLANTES -->
+    <h2>Meias</h2>
+    <div class="grid">
+
+        <div class="card">
+            <img src="img/elenco/raniele.png" alt="Raniele">
+            <div class="nome">Raniele</div>
+            <div class="posicao">Meia</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/maycon.png" alt="Maycon">
+            <div class="nome">Maycon</div>
+            <div class="posicao">Meia</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/charles.png" alt="Charles">
+            <div class="nome">Charles</div>
+            <div class="posicao">Meia</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/martinez.png" alt="José Martínez">
+            <div class="nome">José Martínez</div>
+            <div class="posicao">Meia</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/garro.png" alt="Garro">
+            <div class="nome">Rodrigo Garro</div>
+            <div class="posicao">Meia</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/bidon.png" alt="Bidon">
+            <div class="nome">Breno Bidon</div>
+            <div class="posicao">Meia</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/ryan.png" alt="ryan">
+            <div class="nome">Ryan</div>
+            <div class="posicao">Meia</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/carrillo.png" alt="carrillo">
+            <div class="nome">André Carrillo</div>
+            <div class="posicao">Meia</div>
+        </div>
+
+    </div>
+
+    <!-- ATACANTES -->
+    <h2>Atacantes</h2>
+    <div class="grid">
+
+        <div class="card">
+            <img src="img/elenco/yuri.png" alt="Yuri Alberto">
+            <div class="nome">Yuri Alberto</div>
+            <div class="posicao">Atacante</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/romero.png" alt="Romero">
+            <div class="nome">Ángel Romero</div>
+            <div class="posicao">Atacante</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/depay.png" alt="Memphis Depay">
+            <div class="nome">Memphis Depay</div>
+            <div class="posicao">Atacante</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/magno.png" alt="Talles Magno">
+            <div class="nome">Talles Magno</div>
+            <div class="posicao">Atacante</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/vitinho.png" alt="vitinho">
+            <div class="nome">Vitinho</div>
+            <div class="posicao">Atacante</div>
+        </div>
+
+        <div class="card">
+            <img src="img/elenco/kayke.png" alt="kayke">
+            <div class="nome">Kayke</div>
+            <div class="posicao">Atacante</div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
